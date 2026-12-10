@@ -1,4 +1,7 @@
 ## EX-02-Cross-Platform Prompting: Evaluating Diverse Prompt Engineering Techniques in AI-Powered Applications
+## Aim
+ Blockchain is a decentralized record-keeping system that enables multiple participants to maintain and verify shared information. Transactions are collected into blocks, which are linked using cryptographic hashes. Network participants validate transactions through consensus mechanisms before new blocks are added. This process supports transparency, security, and resistance to unauthorized modifications. Public, private, consortium, and hybrid blockchains provide different levels of participation and control. Applications include cryptocurrency, supply chain tracking, healthcare data sharing, and smart contracts. Despite its potential, blockchain must address challenges such as scalability, energy usage, and implementation costs. Its importance lies in providing a shared and verifiable method of managing digital information.
+
 **Evaluation:**
 
 | Criterion | Observation |
